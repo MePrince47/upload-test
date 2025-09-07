@@ -26,7 +26,7 @@ describe('UploadListComponent', () => {
 
     fixture = TestBed.createComponent(UploadListComponent);
     component = fixture.componentInstance;
-    fixture.detectChanges(); // lance ngOnInit
+    fixture.detectChanges(); 
   }));
 
   it('should create', () => {

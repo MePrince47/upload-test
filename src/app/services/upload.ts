@@ -103,7 +103,7 @@ export class UploadService {
 
   constructor() { }
   
-  // Méthode qui retourne les uploads avec un délai simulé de 2 secondes
+  //Ici c'est notre méthode qui retourne les uploads avec un délai simulé de 2 secondes
   getUploads(): Observable<UploadData[]> {
     return of(uploads).pipe(delay(2000));
   }
